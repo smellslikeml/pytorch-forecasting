@@ -1,4 +1,5 @@
 from pytorch_forecasting.layers._blocks._frets_block import FreTSCore
+from pytorch_forecasting.layers._blocks._timefilter_block import TimeFilterBlock
 from pytorch_forecasting.layers._blocks._modern_tcn_block import ModernTCNBlock
 from pytorch_forecasting.layers._blocks._residual_block_dsipts import ResidualBlock
 from pytorch_forecasting.layers._blocks._scinet_block import SCIBlock
@@ -14,6 +15,7 @@ __all__ = [
     "ModernTCNBlock",
     "SCIBlock",
     "STADModule",
+    "TimeFilterBlock",
     "TSMixerBlock",
     "TransformerBlock",
 ]
